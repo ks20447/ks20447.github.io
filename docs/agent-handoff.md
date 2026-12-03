@@ -22,9 +22,12 @@ human commit author.
   expansion/retraction, media, project and CV layouts, contact and QR visibility.
 - Checks: production build and `git diff --check` passed; design detector flagged
   an obsolete accent-border declaration, which was removed (the full border wins).
-- Git: started clean on main at 5593769. User requested publication after review;
-  committing the verified design changes with Agent: Codex attribution and pushing
-  main to trigger GitHub Pages. Dev preview runs at localhost:4321.
+- Git: committed the reviewed changes as 4d795f0 with Agent: Codex attribution.
+  User requested publication, but HTTPS push failed because no GitHub credentials
+  were available. Connected GitHub blob creation also returned HTTP 403,
+  "Resource not accessible by integration". No remote update or deployment occurred.
+  Commit this outcome note separately; an authenticated `git push origin main`
+  publishes both commits. Dev preview runs at localhost:4321.
 
 ## 2026-11-17 — Codex — Jetson cluster dashboard refresh
 
