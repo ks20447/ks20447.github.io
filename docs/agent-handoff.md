@@ -6,6 +6,26 @@ changed files, checks, pending work and commit/push status. Keep roughly ten rec
 entries; use Git history for older details. Do not infer agent identity from the
 human commit author.
 
+## 2026-12-03 — Codex — Portfolio design refinement
+
+- Simplified the portrait treatment and hero, increased reading sizes, and added
+  direct CV/PDF access plus Tools navigation. Preserved slate/teal in both modes;
+  consolidated existing palette tokens at the top of `global.css`.
+- Gave the two real projects a larger two-column grid, retaining numbers 02/03.
+  Project 01 remains available as a clearly labelled placeholder link below them.
+- Refined compact tool cards, independent expansion, focus states and screenshot
+  links. All supplied tool descriptions still start collapsed; credits retained.
+- Improved project reading width, mobile contact/navigation, and the HTML CV's
+  desktop section layout. The separate downloadable PDF is unchanged.
+- Files: shared layout, homepage, CV and project templates, global CSS, AGENTS.md.
+  Browser review covered 1440px desktop and 390px mobile, light/dark themes, tools
+  expansion/retraction, media, project and CV layouts, contact and QR visibility.
+- Checks: production build and `git diff --check` passed; design detector flagged
+  an obsolete accent-border declaration, which was removed (the full border wins).
+- Git: started clean on main at 5593769. User requested publication after review;
+  committing the verified design changes with Agent: Codex attribution and pushing
+  main to trigger GitHub Pages. Dev preview runs at localhost:4321.
+
 ## 2026-11-17 — Codex — Jetson cluster dashboard refresh
 
 - Follow-up: moved the visible Jetson summary into the expandable description

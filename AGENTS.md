@@ -58,18 +58,24 @@ credits and distinguish team work from individual work.
 
 - Preserve the established slate/teal palette in both light and dark modes.
   Use existing variables (`--bg`, `--surface`, `--text`, `--muted`, `--line`,
-  `--accent`, etc.). The final palette declarations near the end of global.css
-  override older root values near the start; inspect the cascade before editing.
+  `--accent`, etc.). Palette declarations are consolidated at the start of
+  global.css; inspect responsive overrides before editing components.
 - DM Sans is body text; Manrope is headings. Fonts come from Google Fonts with
   fallbacks. Reuse the existing container, section, eyebrow, button, tags and card
   classes. Keep generous spacing, thin borders and restrained decoration.
-- Reuse responsive rules (notably 900px and 640px breakpoints). Check narrow and
+- Reuse responsive rules (notably 1000px, 900px and 640px breakpoints). Check narrow and
   wide layouts for overflow and ensure text remains readable.
-- Project cards are larger, numbered links to project pages. Tools are smaller
+- Completed project cards use a two-column desktop grid, keeping their existing
+  project numbers. Illustrative placeholders appear as small links below them.
+  The hero offers a direct PDF download, and shared navigation links to Tools and CV.
+  The HTML CV uses section labels beside content on desktop and stacks on mobile.
+  Project cards are larger, numbered links to project pages. Tools are smaller
   placards, capped at 340px, in `.tool-grid`, with no separate tool pages.
 - Each tool shows a screenshot, title, technology chips and a native
   `<details class="tool-description">` with Show/Hide description labels.
-  Descriptions must start collapsed: do not set `open`. Keep the supplied full
+  Cards align at their tops so expanding one does not stretch its neighbours.
+  Screenshot links open the full-size asset. Descriptions must start collapsed:
+  do not set `open`. Keep the supplied full
   description inside and tags outside. Attribution can remain visible below it.
 - Tool screenshot areas are 16:9 with `object-fit: contain`; existing
   `.tool-screenshot-tall` crops tall screenshots from the top. Inspect the result

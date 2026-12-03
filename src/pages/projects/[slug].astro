@@ -6,9 +6,9 @@ const { project } = Astro.props;
 const base = import.meta.env.BASE_URL;
 ---
 <Layout title={`${project.title} — Adam Morris`} description={project.summary}>
-  <article class="container detail">
+  <article class="container detail project-detail">
     <a class="text-link" href={`${base}#projects`}>← All projects</a>
-    <h1>{project.title}</h1><p class="lead">{project.summary}</p><p class="eyebrow">{project.category}</p>
+    <h1>{project.title}</h1><p class="lead">{project.summary}</p><p class="project-category">{project.category.toLowerCase()}</p>
     <div class="tags">{project.tags.map(tag => <span>{tag}</span>)}</div>
     {'swarm' in project && project.swarm ? <>
       <p class="project-context">{project.date} · {project.venue}</p>
@@ -27,7 +27,7 @@ const base = import.meta.env.BASE_URL;
       <figure class="robot-platform"><img src={`${base}projects/pololu-3pi-plus.jpg`} alt="Pololu 3pi+ 32U4 OLED robot with two driven wheels and onboard electronics" width="600" height="480" /><figcaption>Pololu 3pi+ 32U4 OLED robot. Manufacturer reference photo: <a href="https://www.pololu.com/product/4975/pictures">Pololu</a>.</figcaption></figure>
       <p class="project-context">Project {project.number} · Solo and group challenges · Pololu 3pi+ · Arduino (C++)</p>
       <section class="project-part" aria-labelledby="solo-title">
-        <p class="eyebrow">PART 1 / SOLO CHALLENGE</p>
+        <p class="project-context">Solo challenge</p>
         <h2 id="solo-title">Line sensing, kinematics & PID control</h2>
         <p>I implemented the sensing and control components for the individual robotics challenge in Arduino (C++).</p>
         <ul class="experience-points">
@@ -39,7 +39,7 @@ const base = import.meta.env.BASE_URL;
         <a class="text-link" href="https://www.youtube.com/watch?v=NYZzk-loSlc">Watch the solo challenge on YouTube ↗</a>
       </section>
       <section class="project-part" aria-labelledby="group-title">
-        <p class="eyebrow">PART 2 / GROUP CHALLENGE</p>
+        <p class="project-context">Group challenge</p>
         <h2 id="group-title">Evolutionary PID tuning</h2>
         <p>In the group task, we investigated automatic wheel-speed controller tuning using a genetic algorithm, testing constant and reversing speed demands on hardware.</p>
       <figure class="project-evidence"><img src={`${base}${project.image}`} alt="Measured wheel speed and control error during a direction reversal, from Figure 5 of the project report" width="800" height="390" /><figcaption>Controller response during direction reversal. Figure 5 from the project report; example fitness score: 0.04.</figcaption></figure>
